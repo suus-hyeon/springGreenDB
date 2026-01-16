@@ -32,7 +32,11 @@ delete from test2;
 
 desc test2; 
 
+<<<<<<< HEAD
 -- 필드 구조변경(alter table 테이블명 ~~~!!)
+=======
+-- 필드 구조변경(alter table 테이블명 ~~~)
+>>>>>>> branch 'master' of https://github.com/suus-hyeon/springGreenDB.git
 
 -- test2 테이블에 job필드 추가(가변길이문자 10Byte) - add column
 alter table test2 add column job varchar(10);
